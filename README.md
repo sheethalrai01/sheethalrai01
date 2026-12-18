@@ -46,15 +46,17 @@ Git · GitHub · VS Code
 
 ---
 
+
 ## Selected Projects
 
-| Project                                           | Description                                                                                                                                                               | Technologies                                       |
-| ------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------- |
-| **AI-Powered PDF Learning & Assessment Platform** | An AI-based learning platform that analyzes study material, identifies important topics, generates notes and questions, creates tests, and provides performance analysis. | Python · FastAPI · React · PostgreSQL · Gemini API |
-| **AI Resume Analyzer**                            | An AI-powered application that analyzes resumes and extracts relevant information to assist with resume evaluation.                                                       | Python · AI                                        |
-| **AI Medical Symptom Checker**                    | An AI-powered application that analyzes user-provided symptoms and provides preliminary health-related information and guidance.                                          | Python · AI                                        |
-| **OTP Authentication System**                     | A secure authentication system with registration, login, and email-based OTP verification.                                                                                | React · Spring Boot · MySQL                        |
-| **Attendance Analytics Portal**                   | A web application for recording attendance and visualizing attendance trends and reports.                                                                                 | React · Spring Boot · MySQL                        |
+| Project | Description | Technologies |
+|---|---|---|
+| **Study House – Smart AI PDF Analyzer** | An AI-powered learning platform that analyzes PDF study materials, identifies important topics, generates notes, explanations and practice questions, and creates assessments with performance analysis. | Python · FastAPI · React · PostgreSQL · AI |
+| **MindSprint – Aptitude Practice Portal** | A web-based aptitude preparation platform that helps students practice company-oriented aptitude questions across Quantitative Aptitude, Verbal Ability and Technical topics. | Next.js · React · TypeScript · Prisma · MySQL |
+| **AI Resume Analyzer** | An AI-powered application that analyzes resumes, extracts relevant information and provides ATS-based feedback to improve resume quality. | Python · FastAPI · React · SQLite · Generative AI |
+| **OTP Authentication System** | A secure authentication application featuring user registration, login and email-based OTP verification. | React · Spring Boot · MySQL |
+| **AI Medical Symptom Checker** | An AI-powered application that analyzes user-provided symptoms and provides preliminary health-related information and guidance. | Python · AI |
+| **Attendance Analytics Portal** | A web application for recording attendance, managing records and visualizing attendance trends and reports. | React · Spring Boot · MySQL |
 
 
 ---
